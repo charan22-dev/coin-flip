@@ -13,3 +13,6 @@ Locked: 29 Dec 2026, before any real data was analysed
 Results and score: filled in after each check.
 
 **1. Broken traffic split.** Guess 35, actual 15.5 (753 of 4,873 tests; about 5 expected by chance).
+
+**2. Real winners.** Guess 15, actual 2.9 under the rule fixed in advance (91 of 3,159 tests).
+After fixing a wrong assumption: 2.2 (77 of 3,481). This counts only winners we can prove.
