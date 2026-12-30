@@ -7,8 +7,9 @@ d = load(*sys.argv[1:])
 r = replay(d)
 rng = np.random.default_rng(2026)
 print(f"races {len(r)}  experiments {r.experiment_id.nunique()}  median daily looks {r.looks.median():.0f}")
-m1 = r[r.metric_id == 1]
-print(f"CHECK measure 1, significant at the end: {(abs(m1.final_z) > Z).sum()} of {len(m1)}  (paper: 26 of 99)")
+paper = {1: 26, 2: 27, 3: 25, 4: 27}  # Liu et al. (2021), Table 2: t-test significant at the end
+for m, g in r.groupby("metric_id"):
+    print(f"CHECK measure {m}, significant at the end: {(abs(g.final_z) > Z).sum()} of {len(g)}  (paper: {paper[m]})")
 
 
 def show(name, x):

@@ -16,3 +16,5 @@ Results and score: filled in after each check.
 
 **2. Real winners.** Guess 15, actual 2.9 under the rule fixed in advance (91 of 3,159 tests).
 After fixing a wrong assumption: 2.2 (77 of 3,481). This counts only winners we can prove.
+
+**3. Early wins that vanish.** Guess 50, actual 51 (58 of 113 early wins; 95% range 38 to 66).
